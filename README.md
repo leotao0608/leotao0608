@@ -1,16 +1,35 @@
-## Hi there 👋
+## Hi there 👋 I'm Xichen (Leo) Tao
 
-<!--
-**leotao0608/leotao0608** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First-year **Computer Science** student at the **University of Toronto**, interested in backend engineering and AI/ML. I like learning by building real projects.
 
-Here are some ideas to get you started:
+- 🔭 I'm currently working on **Gomoku AI**, a C++ engine (MCTS + minimax with alpha-beta pruning) guided by a TensorFlow CNN policy network. I'm growing it into a full-stack web app with accounts, saved game records and online play.
+- 🌱 I'm currently learning **backend development and SQL** (Python, PostgreSQL, REST APIs), plus TypeScript
+- 🧩 I also maintain **CCC Practice Zone**, a site with Canadian Computing Competition problems, tutorials and solution approaches
+- 👯 I'm looking to collaborate on backend projects, game AI, or anything ML-related
+- 🤔 I'm looking for help with backend architecture and testing practices
+- 📫 How to reach me: [your email] · [LinkedIn URL]
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech I use
+![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat&logo=tensorflow&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
+
+**Learning:** ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+
+### 📌 Featured projects
+| Project | Description |
+|---|---|
+| [Gomoku AI]([repo link]) | 15×15 Gomoku engine in C++ (MCTS + minimax) with a CNN policy model trained on about 1.2M board positions |
+| [CCC Practice Zone]([site link]) | CCC Junior and Senior problems with Markdown tutorials, strategies and answer keys |
+
+### 🏆 Highlights
+- CCC Honour Roll
+- CSC110 RSG Group Assistant Leader at UofT
+- Former Coding Club Leader at Campbell Collegiate: ran weekly meetings for 20+ members and taught C++ for CCC prep
+
+<!-- Optional: GitHub stats card -->
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=leotao0608&show_icons=true&hide_border=true)
