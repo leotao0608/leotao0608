@@ -7,8 +7,8 @@ First-year **Computer Science** student at the **University of Toronto**, intere
 - 🧩 I also maintain **CCC Practice Zone**, a site with Canadian Computing Competition problems, tutorials and solution approaches
 - 👯 I'm looking to collaborate on backend projects, game AI, or anything ML-related
 - 🤔 I'm looking for help with backend architecture and testing practices
-- 📫 How to reach me: [your email] · [LinkedIn URL]
-
+- 📫 How to reach me: [email](leotao0608@gmail.com) · [LinkedIn](https://www.linkedin.com/in/xichen-tao/)
+[Learn more about me](https://leotao0608.github.io/)
 ### 🛠️ Tech I use
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
