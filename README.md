@@ -31,5 +31,3 @@ First-year **Computer Science** student at the **University of Toronto**, intere
 - CSC110 RSG Group Assistant Leader at UofT
 - Former Coding Club Leader at Campbell Collegiate: ran weekly meetings for 20+ members and taught C++ for CCC prep
 
-<!-- Optional: GitHub stats card -->
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=leotao0608&show_icons=true&hide_border=true)
