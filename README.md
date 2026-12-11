@@ -1,5 +1,8 @@
 ## Hi there 👋 I'm Xichen (Leo) Tao
 
+
+<a href="https://leotao0608.github.io/"><img src="https://img.shields.io/badge/My_personal_website-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="My personal website"></a>
+
 First-year **Computer Science** student at the **University of Toronto**, interested in backend engineering and AI/ML. I like learning by building real projects.
 
 - 🔭 I'm currently working on **Gomoku AI**, a C++ engine (MCTS + minimax with alpha-beta pruning) guided by a TensorFlow CNN policy network. I'm growing it into a full-stack web app with accounts, saved game records and online play.
@@ -8,9 +11,6 @@ First-year **Computer Science** student at the **University of Toronto**, intere
 - 👯 I'm looking to collaborate on backend projects, game AI, or anything ML-related
 - 🤔 I'm looking for help with backend architecture and testing practices
 - 📫 How to reach me: [email](mailto:leotao0608@gmail.com) · [LinkedIn](https://www.linkedin.com/in/xichen-tao/)
-
-
-<a href="https://leotao0608.github.io/"><img src="https://img.shields.io/badge/My_personal_website-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="My personal website"></a>
 
 ### 🛠️ Tech I use
 ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=cplusplus&logoColor=white)
