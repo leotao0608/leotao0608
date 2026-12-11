@@ -26,8 +26,8 @@ First-year **Computer Science** student at the **University of Toronto**, intere
 ### 📌 Featured projects
 | Project | Description |
 |---|---|
-| [Gomoku AI]([repo link]) | 15×15 Gomoku engine in C++ (MCTS + minimax) with a CNN policy model trained on about 1.2M board positions |
-| [CCC Practice Zone]([site link]) | CCC Junior and Senior problems with Markdown tutorials, strategies and answer keys |
+| [Gomoku AI](https://github.com/leotao0608/Gomoku-machine-learning-AI/) | 15×15 Gomoku engine in C++ (MCTS + minimax) with a CNN policy model trained on about 1.2M board positions |
+| [CCC Practice Zone](https://leotao0608.github.io/coding-club-CCC/) | CCC Junior and Senior problems with Markdown tutorials, strategies and answer keys |
 
 ### 🏆 Highlights
 - CCC Honour Roll
