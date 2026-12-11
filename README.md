@@ -32,5 +32,5 @@ First-year **Computer Science** student at the **University of Toronto**, intere
 ### 🏆 Highlights
 - CCC Honour Roll
 - CSC110 RSG Group Assistant Leader at UofT
-- Former Coding Club Leader at Campbell Collegiate: ran weekly meetings for 20+ members and taught C++ for CCC prep
+- Coding Club Leader in Highschool: ran weekly meetings for 20+ members
 
