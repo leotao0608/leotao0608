@@ -1,6 +1,6 @@
 ## Hi there 👋 I'm Xichen (Leo) Tao
 
-<a href="https://leotao0608.github.io/"><img src="https://img.shields.io/badge/Personal_Website-leotao0608.github.io-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Personal Website"></a>
+<a><img src="https://img.shields.io/badge/Personal_Website-leotao0608.github.io-2ea44f?style=for-the-badge&logo=googlechrome&logoColor=white" alt="My Personal Website"></a>
 
 First-year **Computer Science** student at the **University of Toronto**, interested in backend engineering and AI/ML. I like learning by building real projects.
 
